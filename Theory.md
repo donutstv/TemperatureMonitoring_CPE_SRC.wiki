@@ -15,7 +15,6 @@
    240 MHz (600 DMIPS) จำนวน 2 คอร์พร้อมหน่วยความจำ SRAM ขนาด 520 KB และ Flash Memory ขนาด 4 MB (32 Mbit) รองรับการ เชื่อมต่อ 
    Wireless LAN ความถี่ 2.4 GHz มาตรฐาน IEEE 802.11 b/g/n และ Dual Mode Bluetooth (Classic and BLE) พร้อมอินเตอร์เฟส GPIO ต่างๆ 
    ได้แก่ UARTs SPI I2S ADC DAC I2C PWM SDIO 
-
          สามารถพัฒนาโปรแกรมบทแพลตฟอร์ม Arduino โดยติดตั้ง Board Support Package ชื่อ arduinoesp32 จาก GitHub ของ Espressif บอร์ด 
    มาพร้อม USB-to-Serial ชิพ CP2104 ของ Silicon Labs สามารถเสียบเข้าคอมพิวเตอร์แล้วติดตั้งไดรฟเวอร์เป็น Virtual COM Port แล้วสามารถ 
    โปรแกรมตัวบอร์ดผ่าน Arduino IDE ได้ พร้อมวงจรอัพโหลดอัตโนมัติ ไม่ต้องกดปุ่ม Program และ Reset เพื่ออัพโหลด 
@@ -43,6 +42,7 @@
        o รองรับ WPA / WPA2 / WPA2-Enterprise / WPS 
        o รองรับการเข้ารหัส AES / RSA / ECC / SHA o ช่องทางการอัพเกรดเฟิร์มแวร์ UART / OTA (via network) 
        o รองรับเครือข่าย IPv4, IPv6, SSL, TCP / UDP / HTTP / FTP / MQTT
+
 คุณสมบัติของบอร์ด ESPino32 
 - ใช้โมดูล ESP-WROOM-32 ใช้ชิพ ESP32 2.4 GHz Wi-Fi and Bluetooth Combo SoC จาก Espressif Systems 
 - มีวงจร USB-to-UART ใช้ชิพ CP2104 จาก Silicon Labs สำหรับโปรแกรมและสื่อสารผ่านพอร์ตอนุกรม ของบอร์ด 
