@@ -9,4 +9,36 @@
    หลวมๆ และสื่อสารกันด้วยวิธีการ asynchronous messaging (อซิงค์โครนัส) ช่วยให้แพลตฟอร์มของ NETPIE มี reliability สูง สามารถนำไปใช้ซ้ำ และ 
    พัฒนาต่อเติมได้ง่าย
 
-2. 
+2. คุณสมบัติของบอร์ด ESPino32 
+         บอร์ด ESPino32 เป็นบอร์ดไมโครคอนโทรลเลอร์พร้อมโมดูลสื่อสาร Wireless LAN และ Bluetooth ใช้ โมดูล ESP-WROOM-32 (EFDV571) ชิพ 
+   ESP32 2.4 GHz Wi-Fi and Bluetooth Combo SoC จาก Espressif Systems เป็นไมโครคอนโทรลเลอร์ 32-bit Tensilica LX6 ความเร็วสูงสุด 
+   240 MHz (600 DMIPS) จำนวน 2 คอร์พร้อมหน่วยความจ า SRAM ขนาด 520 KB และ Flash Memory ขนาด 4 MB (32 Mbit) รองรับการ เชื่อมต่อ 
+   Wireless LAN ความถี่ 2.4 GHz มาตรฐาน IEEE 802.11 b/g/n และ Dual Mode Bluetooth (Classic and BLE) พร้อมอินเตอร์เฟส GPIO ต่างๆ 
+   ได้แก่ UARTs SPI I2S ADC DAC I2C PWM SDIO 
+         สามารถพัฒนาโปรแกรมบทแพลตฟอร์ม Arduino โดยติดตั้ง Board Support Package ชื่อ arduinoesp32 จาก GitHub ของ Espressif บอร์ด 
+   มาพร้อม USB-to-Serial ชิพ CP2104 ของ Silicon Labs สามารถ เสียบเข้าคอมพิวเตอร์แล้วติดตั้งไดรฟเวอร์เป็น Virtual COM Port แล้วสามารถ 
+   โปรแกรมตัวบอร์ดผ่าน Arduino IDE ได้ พร้อมวงจรอัพโหลดอัตโนมัติ ไม่ต้องกดปุ่ม Program และ Reset เพื่ออัพโหลด 
+   บอร์ด ESPino32 เหมาะส าหรับการน าไปพัฒนางานชิ้นงาน Internet of Things เป็นอุปกรณ์ปลายทาง เพื่ออ่านค่าจากเซ็นเซอร์หรือส่งค่าควบคุมไปยัง 
+   อุปกรณ์ผ่าน Wi-Fi หรือ Bluetooth สามารถน าไปใช้ได้ตั้งแต่การ เรียนรู้จนใช้งานจริง
+         คุณสมบัติของตัวโมดูล ESP-WROOM-32 (*เฉพาะส่วน Wireless Module จาก Espressif Systems) 
+   - Wi-Fi 
+      o ช่วงความถี่การท างาน 2.4 – 2.5 GHz 
+      o รองรับโพรโตคอล 802.11 b/g/n (802.11n up to 150 Mbps) 
+      o A-MPDU and A-MSDU aggregation and 0.4 uS guard interval support
+   - Bluetooth 
+      o รองรับโพรโตคอล Bluetooth 4.2 BR/EDR และ BLE 
+      o NZIF receiver with -98 dBm sensitivity 
+      o Class-1, class-2 and class-3 transmitter 
+      o AFH 
+      o CVSD and SBC 
+   - Hardware 
+      o โมดูลรองรับอินเตอร์เฟส SD card, UART, SPI, SDIO, I2C, LED PWM, Motor PWM, I2S, I2C, IR 
+      o Hall Sensor และ Temperature Sensor บนชิพ 
+      o 40 MHz crystal บนบอร์ด 
+      o แรงดันการทำงาน 2.3 ถึง 3.6 โวลต์ 
+      o กระแสไฟฟ้าเฉลี่ยในการท างาน 80 มิลลิแอมป์
+   - Software 
+      o รองรับ Wi-Fi โหมด Station, SoftAP, SoftAP+Station, P2P 
+      o รองรับ WPA / WPA2 / WPA2-Enterprise / WPS 
+      o รองรับการเข้ารหัส AES / RSA / ECC / SHA o ช่องทางการอัพเกรดเฟิร์มแวร์ UART / OTA (via network) 
+      o รองรับเครือข่าย IPv4, IPv6, SSL, TCP / UDP / HTTP / FTP / MQTT
