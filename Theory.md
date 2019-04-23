@@ -80,11 +80,11 @@
   2. เลือก Tool>Port>เลือก port ที่เราใช้เชื่อมต่อกับคอมพิวเตอร์
   3. upload เมื่อสำเร็จจะขึ้น done 
 การติดตั้ง ardunio
-  1. เข้าเว็บ https://www.arduino.cc/en/Main/Software
+1. เข้าเว็บ https://www.arduino.cc/en/Main/Software
   ![](https://sv1.picz.in.th/images/2019/04/24/wNs1o9.png?fbclid=IwAR0dONbGMWrtcnp44z0gfkt--MXtwpSNsedoZ4Krt_oOg-mhaIsHw16cHgI)
-  2. ทำการโหลด 
+2.ทำการโหลด 
   ![](https://sv1.picz.in.th/images/2019/04/24/wNsKGJ.png)
 การติดตั้ง ESP32
-1. ![](https://www.img.live/images/2019/04/24/3.png)
-2. ![](https://www.img.live/images/2019/04/24/4..png)
+1.![](https://www.img.live/images/2019/04/24/3.png)
+2.![](https://www.img.live/images/2019/04/24/4..png)
   
