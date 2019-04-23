@@ -10,3 +10,15 @@
   (ลูส คัลปปิง) หรือระบบงานที่เป็นอิสระต่อกัน แต่มีความสัมพันธ์กันอย่างหลวมๆ และสื่อสารกันด้วยวิธีการ asynchronous 
   messaging (อซิงค์โครนัส) ช่วยให้แพลตฟอร์มของ netpie มี reliability สูง สามารถนำไปใช้ซ้ำ และพัฒนาต่อเติม 
   ได้ง่าย
+
+2. คุณสมบัติของบอร์ด ESPino32
+         บอร์ด ESPino32 เป็นบอร์ดไมโครคอนโทรลเลอร์พร้อมโมดูลสื่อสาร Wireless LAN และ Bluetooth ใช้ โมดูล ESP-WROOM-32 (EFDV571) ชิพ 
+   ESP32 2.4 GHz Wi-Fi and Bluetooth Combo SoC จาก Espressif Systems เป็นไมโครคอนโทรลเลอร์ 32-bit Tensilica LX6 ความเร็วสูงสุด 
+   240 MHz (600 DMIPS) จำนวน 2 คอร์พร้อมหน่วยความจำ SRAM ขนาด 520 KB และ Flash Memory ขนาด 4 MB (32 Mbit) รองรับการ เชื่อมต่อ 
+   Wireless LAN ความถี่ 2.4 GHz มาตรฐาน IEEE 802.11 b/g/n และ Dual Mode Bluetooth (Classic and BLE) พร้อมอินเตอร์เฟส GPIO ต่างๆ 
+   ได้แก่ UARTs SPI I2S ADC DAC I2C PWM SDIO 
+         สามารถพัฒนาโปรแกรมบทแพลตฟอร์ม Arduino โดยติดตั้ง Board Support Package ชื่อ arduinoesp32 จาก GitHub ของ Espressif บอร์ด 
+   มาพร้อม USB-to-Serial ชิพ CP2104 ของ Silicon Labs สามารถเสียบเข้าคอมพิวเตอร์แล้วติดตั้งไดรฟเวอร์เป็น Virtual COM Port แล้วสามารถ 
+   โปรแกรมตัวบอร์ดผ่าน Arduino IDE ได้ พร้อมวงจรอัพโหลดอัตโนมัติ ไม่ต้องกดปุ่ม Program และ Reset เพื่ออัพโหลด 
+   บอร์ด ESPino32 เหมาะสำหรับการนำไปพัฒนางานชิ้นงาน Internet of Things เป็นอุปกรณ์ปลายทาง เพื่ออ่านค่าจากเซ็นเซอร์หรือส่งค่าควบคุมไปยัง 
+   อุปกรณ์ผ่าน Wi-Fi หรือ Bluetooth สามารถนำไปใช้ได้ตั้งแต่การเรียนรู้จนใช้งานจริง
