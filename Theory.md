@@ -1,3 +1,4 @@
+
 **ทฤษฎีที่เกี่ยวข้อง**
 1. netpie คือ
          NETPIE (Network Platform for Internet of Everything) คือ Cloud Plaform ทำหน้าที่เป็นสื่อกลาง 
