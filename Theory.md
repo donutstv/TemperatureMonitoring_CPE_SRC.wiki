@@ -1,6 +1,6 @@
 ทฤษฎีที่เกี่ยวข้อง
 
-1.netpie คือ
+### 1.netpie คือ
 
    NETPIE (Network Platform for Internet of Everything) คือ Cloud Plaform ทำหน้าที่เป็นสื่อกลาง ที่ 
  ทำให้ 
@@ -15,7 +15,7 @@
  messaging (อซิงค์โครนัส) ช่วยให้แพลตฟอร์มของ NETPIE มี reliability สูง สามารถนำไปใช้ซ้ำ และพัฒนาต่อ 
  เติมได้ง่าย
 
-2.คุณสมบัติของบอร์ด ESPino32
+### 2.คุณสมบัติของบอร์ด ESPino32
 
    บอร์ด ESPino32 เป็นบอร์ดไมโครคอนโทรลเลอร์พร้อมโมดูลสื่อสาร Wireless LAN และ Bluetooth ใช้ โมดูล ESP-WROOM-32 (EFDV571) ชิพESP32 2.4 GHz Wi-Fi and Bluetooth Combo SoC จาก Espressif Systems เป็นไมโครคอนโทรลเลอร์ 32-bit Tensilica LX6 ความเร็วสูงสุด 240 MHz (600 DMIPS) จำนวน 2 คอร์พร้อมหน่วยความจำ SRAM ขนาด 520 KB และ Flash Memory ขนาด 4 MB (32 Mbit) รองรับการ เชื่อมต่อ Wireless LAN ความถี่ 2.4 GHz มาตรฐาน IEEE 802.11 b/g/n และ Dual Mode Bluetooth (Classic and BLE) พร้อมอินเตอร์เฟส GPIO ต่างๆได้แก่ UARTs SPI I2S ADC DAC I2C PWM SDIO 
    สามารถพัฒนาโปรแกรมบทแพลตฟอร์ม Arduino โดยติดตั้ง Board Support Package ชื่อ arduinoesp32 จาก GitHub ของ Espressif บอร์ดมาพร้อม USB-to-Serial ชิพ CP2104 ของ Silicon Labs สามารถเสียบเข้าคอมพิวเตอร์แล้วติดตั้งไดรฟเวอร์เป็น Virtual COM Port แล้วสามารถ 
@@ -73,7 +73,7 @@
 ![](https://img.live/images/2019/03/29/10.jpg)
 ![](https://img.live/images/2019/03/29/11.jpg)
 
-3.Android Studio คือ
+### 3.Android Studio คือ
 
    Android Studio เป็นเครื่องมือพัฒนา IDE (ไอ ดี อี) หรือ Integrated Development Environment (อินทิ 
  เกรต ดีเวลลอปเม้นท์ เอนไวรอนเม้นท์) ที่ถูกสร้างขึ้นมาเพื่อการพัฒนาแอนดรอยด์แอปพลิเคชั่น บนพื้นฐานของแนวคิด 
@@ -82,7 +82,7 @@
  พัฒนาโปรแกรม Android (แอนดรอยด์)
 
 
-4.การเชื่อมต่ออุปกรณ์กับโปรแกรม ardunio
+### 4.การเชื่อมต่ออุปกรณ์กับโปรแกรม ardunio
 
     เราจะต้องทำการเชื่อมต่อกับอุปกรณ์ก่อน จึงจะสามารถใช้งานได้โดยวิธีดังนี้
   1. เริ่มต้นด้วยการเชื่อมต่ออุปกรณ์กับคอมพิวเตอร์
