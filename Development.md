@@ -15,10 +15,6 @@
 
 ![](https://www.img.in.th/images/f804067fba944fc72cdb3aca52323b04.png)
 
-CODE แสดงค่าจาก netpie เข้าโทรศัพท์
-
-![](https://www.img.in.th/images/0b6e602d9b6bdcea7ad98e1cb343034a.png)
-
 ### -Integration1
  
     
