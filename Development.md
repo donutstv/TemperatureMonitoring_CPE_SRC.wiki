@@ -28,7 +28,9 @@
 ![](https://www.img.in.th/images/aa01b8c4e7bca5f7d0221943b46f022a.png)
 
 ### -Integration3
+ทำการแสดงค่าโดยผ่านมือถือได้
 
+![](https://www.img.in.th/images/1817c5446e12382723314e2e1828c836.png)
 
-### -Integration4
+![](https://www.img.in.th/images/f804067fba944fc72cdb3aca52323b04.png)
 
