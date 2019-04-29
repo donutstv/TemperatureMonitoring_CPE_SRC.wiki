@@ -21,7 +21,11 @@
 ![](https://www.img.in.th/images/0b6e602d9b6bdcea7ad98e1cb343034a.png)
     
 ### -Integration2
+ทำการรับค่าโดยผ่าน ESP32 ได้
 
+![](https://www.img.in.th/images/387a786c28047a9e8599c04d6b1c83e1.png)
+
+![](https://www.img.in.th/images/aa01b8c4e7bca5f7d0221943b46f022a.png)
 
 ### -Integration3
 
