@@ -18,16 +18,20 @@
 ### -Integration1
  ทำการรับค่าจาก netpie ได้
 
-รับค่าจาก netpie มาแสดงผ่านแอปพริเคชั่น
+![](https://sv1.picz.in.th/images/2019/05/01/wtrVKE.png)
 
-
+microgear.subscribe จะเป็นการรับค่าจาก netpie
     
 ### -Integration2
 ทำการรับค่าโดยผ่าน ESP32 ได้
 
 ![](https://www.img.in.th/images/387a786c28047a9e8599c04d6b1c83e1.png)
 
+DHT11 จะรับค่าแล้วส่งมาที่ ESP32 โดยรันผ่าน arduino แล้วแสดงผลออกมา
+
 ![](https://www.img.in.th/images/aa01b8c4e7bca5f7d0221943b46f022a.png)
+
+LDR จะรับค่าแล้วส่งมาที่ ESP32 โดยรันผ่าน arduino แล้วแสดงผลออกมา
 
 ### -Integration3
 ทำการแสดงค่าโดยผ่านมือถือได้
@@ -39,3 +43,4 @@
 
 ![](https://www.img.in.th/images/f804067fba944fc72cdb3aca52323b04.png)
 
+![](https://sv1.picz.in.th/images/2019/05/01/wtr6ze.png)
