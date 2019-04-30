@@ -20,7 +20,7 @@
 
 ![](https://sv1.picz.in.th/images/2019/05/01/wt8jNn.png)
 
-ค่า DHT11 รับมา
+ค่า DHT11 รับมา โดยที่แสดงค่าอุณหภูมิและความชื้นพร้อมกัน
 
 ![](https://sv1.picz.in.th/images/2019/05/01/wt8OvS.png)
 
