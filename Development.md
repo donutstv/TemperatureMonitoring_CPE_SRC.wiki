@@ -20,7 +20,7 @@
 
 รับค่าจาก netpie มาแสดงผ่านแอปพริเคชั่น
 
-![](https://www.img.in.th/images/0b6e602d9b6bdcea7ad98e1cb343034a.png)
+
     
 ### -Integration2
 ทำการรับค่าโดยผ่าน ESP32 ได้
@@ -31,7 +31,10 @@
 
 ### -Integration3
 ทำการแสดงค่าโดยผ่านมือถือได้
+
 รับค่าจาก netpie มาแสดงผ่านแอปพริเคชั่นบนโทรศัพท์
+![](https://www.img.in.th/images/0b6e602d9b6bdcea7ad98e1cb343034a.png)
+
 ![](https://www.img.in.th/images/1817c5446e12382723314e2e1828c836.png)
 
 ![](https://www.img.in.th/images/f804067fba944fc72cdb3aca52323b04.png)
