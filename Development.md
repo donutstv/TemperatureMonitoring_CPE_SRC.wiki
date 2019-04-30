@@ -18,9 +18,13 @@
 ### -Integration1
  ทำการส่งค่าไปที่ netpie และ ทำการรับค่าจาก netpie ได้
 
+![](https://www.img.in.th/images/1817c5446e12382723314e2e1828c836.png)
+
 ![](https://sv1.picz.in.th/images/2019/05/01/wt8jNn.png)
 
 ค่า DHT11 รับมา โดยที่แสดงค่าอุณหภูมิและความชื้นพร้อมกัน
+
+![](https://www.img.in.th/images/f804067fba944fc72cdb3aca52323b04.png)
 
 ![](https://sv1.picz.in.th/images/2019/05/01/wt8OvS.png)
 
@@ -44,12 +48,8 @@ LDR จะรับค่าแล้วส่งมาที่ ESP32 โดย
 ### -Integration3
 ทำการแสดงค่าโดยผ่านมือถือได้
 
-รับค่าจาก netpie มาแสดงผ่านแอปพริเคชั่นบนโทรศัพท์
-
-![](https://www.img.in.th/images/1817c5446e12382723314e2e1828c836.png)
-
-![](https://www.img.in.th/images/f804067fba944fc72cdb3aca52323b04.png)
-
 ![](https://www.img.in.th/images/0b6e602d9b6bdcea7ad98e1cb343034a.png)
+
+รับค่าจาก netpie มาแสดงผ่านแอปพริเคชั่นบนโทรศัพท์
 
 ![](https://sv1.picz.in.th/images/2019/05/01/wtr6ze.png)
