@@ -16,7 +16,15 @@
 ![](https://www.img.in.th/images/f804067fba944fc72cdb3aca52323b04.png)
 
 ### -Integration1
- ทำการรับค่าจาก netpie ได้
+ ทำการส่งค่าไปที่ netpie และ ทำการรับค่าจาก netpie ได้
+
+![](https://sv1.picz.in.th/images/2019/05/01/wt8jNn.png)
+
+ค่า DHT11 รับมา
+
+![](https://sv1.picz.in.th/images/2019/05/01/wt8OvS.png)
+
+ค่าที่ LDR รับมา
 
 ![](https://sv1.picz.in.th/images/2019/05/01/wtrVKE.png)
 
@@ -37,10 +45,11 @@ LDR จะรับค่าแล้วส่งมาที่ ESP32 โดย
 ทำการแสดงค่าโดยผ่านมือถือได้
 
 รับค่าจาก netpie มาแสดงผ่านแอปพริเคชั่นบนโทรศัพท์
-![](https://www.img.in.th/images/0b6e602d9b6bdcea7ad98e1cb343034a.png)
 
 ![](https://www.img.in.th/images/1817c5446e12382723314e2e1828c836.png)
 
 ![](https://www.img.in.th/images/f804067fba944fc72cdb3aca52323b04.png)
+
+![](https://www.img.in.th/images/0b6e602d9b6bdcea7ad98e1cb343034a.png)
 
 ![](https://sv1.picz.in.th/images/2019/05/01/wtr6ze.png)
