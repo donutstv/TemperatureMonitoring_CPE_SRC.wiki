@@ -2,16 +2,15 @@
 
 ### 1. การออกแบบหน้าตา  interface
 
-![](https://img.live/images/2019/03/20/gui.jpeg.jpg)
+![](https://www.img.in.th/images/913391649c0e3014b8f38e8d794e9291.png)
 
-![](https://img.live/images/2019/03/20/gui2.jpg)
+![](https://img.live/images/2019/05/01/Picture1.jpg)
 
 
-  text:temperature การแสดงค่าอุณหภูมิ
+  Text ที่ชื่อว่า TEMP จะแสดงค่าอุณหภูมิที่รับมาจากตัวเซนเซอร์
 
-  text:sunlight การแสดงค่าแสง
+  Text ที่ชื่อว่า HUD จะแสดงค่าความชื้นที่รับมาจากตัวเซนเซอร์
+  
+  Text ที่ชื่อว่า LIGHT จะแสดงค่าแสงที่รับมาจากตัวเซนเซอร์
 
-  text:moisture การแสดงค่าความชื้น
-
-  plain text:Name ใส่ชื่อสถานที่ แล้วกด button
 
